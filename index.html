@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEPELAS - Live Sports</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* MENU */
+header {
+    background: #0b1220;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #22c55e;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #22c55e;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.btn {
+    background: #22c55e;
+    padding: 12px 20px;
+    border: none;
+    color: white;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* LIVE */
+.live {
+    padding: 20px;
+}
+
+.match {
+    background: #1e293b;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* TICKET */
+.ticket {
+    background: #111827;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #0b1220;
+    margin-top: 30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SEPELAS</div>
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#">Live</a>
+        <a href="#">Tickets</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Paris Sportifs en Direct</h1>
+    <p>Suivez les matchs et placez vos paris en temps réel</p>
+    <button class="btn">Commencer</button>
+</section>
+
+<section class="live">
+    <h2>🔥 Matchs en direct</h2>
+
+    <div class="match">
+        <span>TP Mazembe vs Vita Club</span>
+        <span>1 - 0</span>
+    </div>
+
+    <div class="match">
+        <span>Real Madrid vs Barcelona</span>
+        <span>2 - 2</span>
+    </div>
+
+    <div class="match">
+        <span>PSG vs Lyon</span>
+        <span>1 - 1</span>
+    </div>
+</section>
+
+<section class="ticket">
+    <h2>🎟️ Ticket de pari</h2>
+    <label>Match sélectionné</label>
+    <input type="text" placeholder="Ex: Real Madrid vs Barcelona">
+
+    <label>Mise (CDF / $)</label>
+    <input type="text" placeholder="Entrer montant">
+
+    <button class="btn">Valider le pari</button>
+</section>
+
+<div class="footer">
+    © 2026 SEPELAS - Tous droits réservés
+</div>
+
+</body>
+</html>
